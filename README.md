@@ -30,7 +30,7 @@ It allows users to explore courses, register as students, and submit contact for
 ## ⚙️ How to Run the Project
 
 ```bash
-git clone https://github.com/yourusername/educationapp.git
+git clone https://github.com/Arshdeep-kaur-dev/Education-App.git
 cd educationapp
 python manage.py runserver
 ```
