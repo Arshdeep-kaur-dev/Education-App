@@ -1,0 +1,313 @@
+img {
+    width: 100%;
+}
+
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.navbar {
+    background-color: #385e7f;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-item {
+    margin-right: 20px;
+    margin-left: 20px;
+}
+
+.backcolor {
+    background-color: #f0f8ff;
+}
+
+.image-logo {
+    width: 60px;
+    height: 60px;
+    border-radius: 8px;
+}
+/* ------------------------home page---------------------------------------------------------- */
+
+/* Welcome Section */
+.welcome-heading {
+    color: #17275c;
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.welcome-para {
+    color: #2c2c2c;
+    font-size: 18px;
+    line-height: 1.8;
+    /* max-width: 900px; */
+    margin: 0 auto;
+}
+
+.choose-heading {
+    color: #17275c;
+    font-size: 36px;
+    font-weight: 700;
+}
+
+/* Cards */
+.choose-card {
+    background-color: #ffffff;
+    border: 2px solid #e2e8f0;
+    border-radius: 18px;
+    padding: 25px 15px;
+    text-align: center;
+    height: 100%;
+}
+
+
+.choose-card img {
+    width: 100%;
+    height: 240px;
+    margin-bottom: 15px;
+    object-fit: cover;
+}
+
+.choose-card h5 {
+    color: #17275c;
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.choose-card p {
+    color: #475569;
+    font-size: 14px;
+}
+
+.choose-card .btn {
+    background-color: #fbbf24;
+    border: none;
+    font-weight: 600;
+}
+
+/* Still Hunting Section */
+.hunting-section {
+    background-color: #294876;
+    padding: 40px 0;
+}
+
+.hunting-heading {
+    color: #fbbf24;
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.hunting-text {
+    color: #ffffff;
+    font-size: 18px;
+    max-width: 700px;
+    margin: 0 auto 20px auto;
+}
+
+.hunting-btn {
+    background-color: #fbbf24;
+    border: none;
+    padding: 10px 30px;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+/* Feedback Section */
+.feedback-section {
+    background-color: #ffffff;
+    padding: 50px 0;
+}
+
+.feedback-heading {
+    color: #17275c;
+    font-weight: 700;
+}
+
+.feedback-card {
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    padding: 20px;
+    text-align: center;
+    height: 100%;
+    transition: 0.3s;
+}
+
+.feedback-card:hover {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    transform: translateY(-5px);
+}
+
+.feedback-card img {
+    width: 100%;
+    height: 150px;
+    border-radius: 8px;
+    object-fit: cover;
+    margin-bottom: 12px;
+}
+
+.feedback-card h5 {
+    color: #17275c;
+    font-weight: 600;
+}
+
+.course-name {
+    color: #0ea5e9;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.feedback-card p {
+    color: #475569;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.stars {
+    color: #fbbf24;
+    font-size: 18px;
+    margin-top: 8px;
+}
+
+/* -------------------------------------ABOUT US------------------------------------------ */
+
+
+.container {
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.aboutus-style {
+    color: #17275c;
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.about-para {
+    color: #2c2c2c;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.about-h2 {
+    color: #17275c;
+    font-size: 28px;
+    font-weight: 700;
+    margin-top: 30px;
+}
+
+/* ------------------------------------courses------------------------- */
+
+.py-heading {
+    color: #17275c;
+    font-size: 36px;
+    font-weight: 700;
+    padding-top: 40px;
+}
+
+.about-heading {
+    color: #17275c;
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.python-content-box {
+    background-color: #cee4fa;   
+    border: 1px solid #93c5fd;
+    border-radius: 8px;
+    padding: 25px;
+    height: 100%;              
+    color: #1e3a5f;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.about-para-python {
+    color: #2c2c2c;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.course-main-img {
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+}
+
+
+/* Classroom Images */
+.classroom-img {
+    border-radius: 8px;
+    height: 180px;
+    width: 100%;
+    object-fit: cover;
+    transition: 0.3s;
+}
+
+/* ------------------------------gallery--------------------- */
+/* Gallery Photos */
+.gallery-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+
+/* Gallery Videos */
+.video-box {
+    border-radius: 8px;
+    overflow: hidden;
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    padding-bottom: 10px;
+}
+
+.gallery-video {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.video-title {
+    text-align: center;
+    color: #17275c;
+    font-weight: 600;
+    font-size: 14px;
+    margin-top: 8px;
+    padding: 0 10px;
+}
+
+/* ----------------registration styling-------------------------- */
+
+
+.reg-form-box {
+    background-color: #dbeafe;
+    border-radius: 12px;
+    padding: 35px;
+    border: 1px solid #93c5fd;
+}
+
+.reg-heading {
+    color: #17275c;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.reg-btn {
+    padding: 10px 40px;
+    font-weight: 600;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+}

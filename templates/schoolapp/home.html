@@ -1,0 +1,159 @@
+{%extends "schoolapp/base.html"%} {% block body_block %} {% load static %}
+
+<div class="backcolor">
+  <!-- Banner -->
+  <img
+    src="{% static 'images/home-banner.png' %}"
+    class="img-fluid w-100"
+    alt="banner"
+  />
+
+  <h2
+    style="
+      color: #17275c;
+      font-weight: 700;
+      border: 2px solid black;
+      padding: 5px;
+      margin-top: 10px;
+      border-radius: 8px;
+      background-color: #fbbf24;
+    "
+  >
+    <center>Admission Open for 2026 Batch | Register Now!</center>
+  </h2>
+
+  <!-- Welcome Section -->
+  <div class="container mt-5 mb-4 text-center">
+    <h1 class="welcome-heading">Welcome to Online Learning Institute</h1>
+    <p class="welcome-para">
+      Welcome to Online Learning — your gateway to real-time IT education. We
+      offer industry-focused courses designed to help you build job-ready skills
+      from the ground up. Our trainers are not just teachers — they are
+      experienced professionals who bring years of industry knowledge into every
+      class. We focus on practical learning so that by the time you complete
+      your course, you are fully job-ready and confident to face any technical
+      challenge. Join thousands of students who have already transformed their
+      careers with Online Learning. Your journey towards a successful tech
+      career starts right here — enroll today!
+    </p>
+  </div>
+
+  <!-- Why Choose Us -->
+  <div class="whychoose-section">
+    <div class="container">
+      <h1 class="text-center choose-heading">Why Choose Us?</h1>
+      <div class="row mt-4">
+        <div class="col-md-3 mb-4">
+          <div class="choose-card">
+            <img src="{% static 'images/icon1.png' %}" alt="" />
+            <h5>Expert Trainers</h5>
+            <p>Industry professionals with years of experience.</p>
+            <a href="/contact" class="btn btn-warning">Register</a>
+          </div>
+        </div>
+
+        <div class="col-md-3 mb-4">
+          <div class="choose-card">
+            <img src="{% static 'images/icon2.png' %}" alt="" />
+            <h5>Live Projects</h5>
+            <p>Hands-on real world project based on learning.</p>
+            <a href="/contact" class="btn btn-warning">Register</a>
+          </div>
+        </div>
+
+        <div class="col-md-3 mb-4">
+          <div class="choose-card">
+            <img src="{% static 'images/icon3.png' %}" alt="" />
+            <h5>Flexible Timings</h5>
+            <p>Learn at your own pace with flexible schedules.</p>
+            <a href="/contact" class="btn btn-warning">Register</a>
+          </div>
+        </div>
+
+        <div class="col-md-3 mb-4">
+          <div class="choose-card">
+            <img src="{% static 'images/icon4.png' %}" alt="" />
+            <h5>Placement Support</h5>
+            <p>We help you land your dream job after course.</p>
+            <a href="/contact" class="btn btn-warning">Register</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div>
+      <!-- Still Hunting for a Job Section -->
+      <div class="hunting-section">
+        <div class="container text-center">
+          <h4 class="hunting-heading">Still Hunting for a Job?</h4>
+          <p class="hunting-text">
+            Online Learning is a Realtime Training Institute offering Courses on
+            varied IT Technologies like Python Full Stack, Data Analytics and
+            Cyber Security.
+          </p>
+          <a href="/contact" class="btn btn-warning">Register</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Student Feedbacks Section -->
+    <div class="feedback-section">
+      <div class="container">
+        <h1 class="text-center feedback-heading">Student Feedbacks.</h1>
+        <div class="row mt-4">
+          <div class="col-md-3 mb-4">
+            <div class="feedback-card">
+              <img src="{% static 'images/image1.jpg' %}" alt="student" />
+              <h5>Priyanka Sharma</h5>
+              <p class="course-name">Python Full Stack</p>
+              <p>
+                "Best institute for real-time training. Got placed within 2
+                months!"
+              </p>
+              <div class="stars">★★★★★</div>
+            </div>
+          </div>
+
+          <div class="col-md-3 mb-4">
+            <div class="feedback-card">
+              <img src="{% static 'images/image4.jpg' %}" alt="student" />
+              <h5>John Doe</h5>
+              <p class="course-name">Data Analytics</p>
+              <p>
+                "Amazing learning experience. Trainers are very supportive!"
+              </p>
+              <div class="stars">★★★★★</div>
+            </div>
+          </div>
+
+          <div class="col-md-3 mb-4">
+            <div class="feedback-card">
+              <img src="{% static 'images/image3.jpg' %}" alt="student" />
+              <h5>Arjun Mehta</h5>
+              <p class="course-name">Cyber Security</p>
+              <p>
+                "Flexible timings helped me study while working. Highly
+                recommend!"
+              </p>
+              <div class="stars">★★★★☆</div>
+            </div>
+          </div>
+
+          <div class="col-md-3 mb-4">
+            <div class="feedback-card">
+              <img src="{% static 'images/image2.jpg' %}" alt="student" />
+              <h5>Neha Verma</h5>
+              <p class="course-name">Python Full Stack</p>
+              <p>
+                "Live projects gave me real confidence. Best decision for my
+                career!"
+              </p>
+              <div class="stars">★★★★★</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    {% endblock %}
+  </div>
+</div>

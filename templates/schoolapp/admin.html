@@ -1,0 +1,88 @@
+{%extends "schoolapp/base.html"%} {% block body_block %}
+
+<div style="padding: 40px">
+  <h2 style="color: #17275c; font-weight: 700">Student Registration Data</h2>
+
+  <table style="width: 100%; border-collapse: collapse; margin-top: 20px">
+    <thead>
+      <tr style="background-color: #6053b5">
+        <th style="color: white; padding: 12px; border: 1px solid #ccc">
+          Name
+        </th>
+        <th style="color: white; padding: 12px; border: 1px solid #ccc">
+          Email
+        </th>
+        <th style="color: white; padding: 12px; border: 1px solid #ccc">
+          Phone
+        </th>
+        <th style="color: white; padding: 12px; border: 1px solid #ccc">
+          Father Name
+        </th>
+        <th style="color: white; padding: 12px; border: 1px solid #ccc">
+          Message
+        </th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for student in students %}
+      <tr style="background-color: #f8fafc">
+        <td style="padding: 10px; border: 1px solid #ccc">
+          {{ student.name|title }}
+        </td>
+        <td style="padding: 10px; border: 1px solid #ccc">
+          {{ student.email }}
+        </td>
+        <td style="padding: 10px; border: 1px solid #ccc">
+          {{ student.phone }}
+        </td>
+        <td style="padding: 10px; border: 1px solid #ccc">
+          {{ student.father_name|title }}
+        </td>
+        <td style="padding: 10px; border: 1px solid #ccc">
+          {{ student.message }}
+        </td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+
+  <h2 style="color: #17275c; font-weight: 700">Contact Form Data</h2>
+  <table style="width: 100%; border-collapse: collapse; margin-top: 20px">
+    <thead>
+      <tr style="background-color: #6053b5">
+        <th style="color: white; padding: 12px; border: 1px solid #ccc">
+          Name
+        </th>
+        <th style="color: white; padding: 12px; border: 1px solid #ccc">
+          Phone
+        </th>
+        <th style="color: white; padding: 12px; border: 1px solid #ccc">
+          Email
+        </th>
+        <th style="color: white; padding: 12px; border: 1px solid #ccc">
+          Message
+        </th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for contact in contacts %}
+      <tr style="background-color: #f8fafc">
+        <td style="padding: 10px; border: 1px solid #ccc">
+          {{ contact.name|title }}
+        </td>
+        <td style="padding: 10px; border: 1px solid #ccc">
+          {{ contact.phone }}
+        </td>
+        <td style="padding: 10px; border: 1px solid #ccc">
+          {{ contact.email }}
+        </td>
+        <td style="padding: 10px; border: 1px solid #ccc">
+          {{ contact.message }}
+        </td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+
+{% endblock %}

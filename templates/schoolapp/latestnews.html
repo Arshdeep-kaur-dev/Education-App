@@ -1,0 +1,44 @@
+{%extends "schoolapp/base.html"%} {% block body_block %}
+
+<div style="padding: 0 20px 0 20px">
+  <center>
+    <h1 style="margin-top: 20px; color: #17275c">LATEST NEWS</h1>
+  </center>
+
+  <div class="about-banner">
+    <h1 style="color: white">Latest News</h1>
+  </div>
+</div>
+
+<div style="padding: 40px">
+  <div
+    style="
+      background-color: #fbbf24;
+      padding: 20px 25px;
+      border-radius: 8px 8px 0 0;
+    "
+  >
+    <h2 style="color: #17275c; font-weight: 800; margin: 0">LATEST NEWS</h2>
+  </div>
+
+  <div
+    style="background-color: #38bdf8; padding: 25px; border-radius: 0 0 8px 8px"
+  >
+    {% for item in news %}
+    <h5 style="color: white">{{ item.title }}</h5>
+
+    <p
+      style="
+        color: white;
+        font-size: 16px;
+        line-height: 1.8;
+        margin-bottom: 20px;
+      "
+    >
+      {{ item.description }}
+    </p>
+    {% endfor %}
+  </div>
+</div>
+
+{% endblock %}

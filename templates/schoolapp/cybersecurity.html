@@ -1,0 +1,118 @@
+{%extends "schoolapp/base.html"%} {% block body_block %} {% load static %}
+
+<center><h2 class = "py-heading">CyberSecurity</h2></center>
+
+<div class="container mt-5">
+  <div class="row">
+    <div class="col-md-6">
+      <div class="python-content-box">
+        <h2 class="about-heading">CyberSecurity</h2>
+        <p class="about-para-python">
+          CyberSecurity is one of the most in-demand skills in
+          the tech industry today. Our course covers everything from basic
+          security concepts to advanced threat detection and response strategies,
+          making you
+          a complete cybersecurity professional.
+        </p>
+
+        <p class="about-para-python">
+            You will learn about network security, ethical hacking, penetration
+            testing, and incident response. By the end of this course you will be
+            able to protect organizations from cyber threats and secure their
+            digital assets effectively.
+        </p>
+      </div>
+    </div>
+
+      <!-- Right Side - Image -->
+      <div class="col-md-6">
+        <img
+          src="{% static 'images/security.webp' %}"
+          class="img-fluid course-main-img"
+          alt="Cybersecurity Course"
+        />
+      </div>
+    </div>
+  </div>
+
+  <!-- Classroom / Lab Images -->
+  <div class="container mt-5 mb-3">
+    <h2 class="text-center about-heading">Our Classrooms & Labs</h2>
+  </div>
+
+  <div class="container mb-5">
+    <div class="row">
+      <div class="col-md-3 mb-4">
+        <img
+          src="{% static 'images/lab 1.png' %}"
+          class="img-fluid classroom-img"
+          alt="lab"
+        />
+      </div>
+      <div class="col-md-3 mb-4">
+        <img
+          src="{% static 'images/security2.jpg' %}"
+          class="img-fluid classroom-img"
+          alt="lab"
+        />
+      </div>
+      <div class="col-md-3 mb-4">
+        <img
+          src="{% static 'images/lab3.jpg' %}"
+          class="img-fluid classroom-img"
+          alt="lab"
+        />
+      </div>
+      <div class="col-md-3 mb-4">
+        <img
+          src="{% static 'images/security4.jpg' %}"
+          class="img-fluid classroom-img"
+          alt="lab"
+        />
+      </div>
+      <div class="col-md-3 mb-4">
+        <img
+          src="{% static 'images/security5.jpg' %}"
+          class="img-fluid classroom-img"
+          alt="lab"
+        />
+      </div>
+      <div class="col-md-3 mb-4">
+        <img
+          src="{% static 'images/lab6.avif' %}"
+          class="img-fluid classroom-img"
+          alt="lab"
+        />
+      </div>
+      <div class="col-md-3 mb-4">
+        <img
+          src="{% static 'images/security7.jpg' %}"
+          class="img-fluid classroom-img"
+          alt="lab"
+        />
+      </div>
+      <div class="col-md-3 mb-4">
+        <img
+          src="{% static 'images/lab8.jpg' %}"
+          class="img-fluid classroom-img"
+          alt="lab"
+        />
+      </div>
+    </div>
+  </div>
+
+  <!-- Still Hunting Section -->
+  <div class="hunting-section">
+    <div class="container text-center">
+      <h4 class="hunting-heading">Still Hunting for a Job?</h4>
+      <p class="hunting-text">
+        Online Learning is a Realtime Training Institute offering Courses on
+        varied IT Technologies like Python Full Stack, Data Analytics and Cyber
+        Security.
+      </p>
+      <a href="/contact" class="btn btn-warning">Register</a>
+    </div>
+  </div>
+
+  {% endblock %}
+</div>
